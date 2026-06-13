@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Joker Farm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="logo">Joker Farm</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <h2>Solicitar Información</h2>
+        <p>Completa el formulario y nos pondremos en contacto contigo.</p>
+
+        <form class="info-form" action="#" method="POST">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="interes">Tema de Interés:</label>
+                <select id="interes" name="interes">
+                    <option value="semillas">Asesoramiento de Semillas</option>
+                    <option value="cultivo">Sistemas de Iluminación</option>
+                    <option value="mayorista">Distribución / Mayorista</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Consulta:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu pregunta..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Solicitud</button>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Joker Farm - Entrega de Arquitectura de la Información</p>
+    </footer>
+</body>
+</html>
